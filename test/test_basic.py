@@ -1,4 +1,5 @@
 from unittest import TestCase
+
 from dev_template.basic_class import BasicClass
 
 
